@@ -40,7 +40,7 @@ function Home() {
           <div className="line2">Nidhaan Khare</div>
             <div className="line3">
               <Typewriter
-                words={["WEB DEVELOPER", "SOFTWARE DEVELOPER", "EDITOR"]}
+                words={["SOFTWARE DEVELOPER", "WEB DEVELOPER", "AIML Engineer", "Data Analyst"]}
                 loop={0} // 0 = infinite
                 cursor
                 cursorStyle="_"

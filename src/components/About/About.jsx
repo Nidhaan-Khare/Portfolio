@@ -110,15 +110,14 @@ function About() {
               <ul>
                 <li><span>DEGREE</span> : B-TECH</li>
                 <li><span>BRANCH</span> : COMPUTER SCIENCE AND ENGINEERING (ARTIFICIAL INTELLIGENCE)</li>
-                {/* <li><span>CGPA</span> : 8.2</li> */}
               </ul>
             </div>
             <div className="skills">
               <h1>Skills</h1>
               <ul>
                 <li>MERN STACK WEB DEVELOPER</li>
-                <li>DSA</li>
-                <li>JAVA</li>
+                <li>DSA (JAVA)</li>
+                <li>AIML , Data Analyst</li>
               </ul>
             </div>
           </div>
